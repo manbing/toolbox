@@ -1,0 +1,4 @@
+config SENSOR_DS18B20
+        tristate "Temperature sensor support"
+        help
+          Say yes here to support temperature sensor, DS18B20
